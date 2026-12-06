@@ -31,6 +31,7 @@ A lightweight, cross-platform desktop GUI wrapper for **[Microsoft MarkItDown](h
    ```
 
 *(Note for Linux users: ensure `python3-tkinter` is installed via your system package manager.)*
+
 3. **Run the application:**
    ```bash
    python markitdown_gui.py
@@ -63,7 +64,3 @@ The compiled executable will be generated at `dist/MarkItDown-GUI.exe`.
 ## License
 
 This GUI wrapper is released under the **MIT License**. Please refer to the [official Microsoft MarkItDown repository](https://github.com/microsoft/markitdown/blob/main/LICENSE) for upstream licensing details.
-
-```
-
-*(Note: Because nested triple backticks inside a single chat block can get split by the browser renderer, verify that the three `bash` and `powershell` code blocks inside your pasted files close cleanly with three backticks ```` ``` ```` on their own line before committing in VS Code.)*

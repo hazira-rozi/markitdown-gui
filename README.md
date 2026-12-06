@@ -31,6 +31,7 @@ Antarmuka grafis (GUI) desktop yang ringan dan lintas platform untuk **[Microsof
    ```
 
 *(Catatan untuk pengguna Linux: pastikan paket `python3-tkinter` sudah terpasang melalui manajer paket distribusi Anda.)*
+
 3. **Jalankan aplikasi:**
    ```bash
    python markitdown_gui.py
